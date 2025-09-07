@@ -1,0 +1,1904 @@
+
+    <html>
+    <head>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f5f5f5;
+                padding: 20px;
+            }
+            h3 {
+                margin-top: 30px;
+                color: #333;
+            }
+            table.outer, table.inner {
+                border-collapse: collapse;
+                table-layout: fixed;
+                width: 100%;
+            }
+            td {
+                border: 1px solid #aaa;
+                text-align: center;
+                vertical-align: middle;
+                font-size: 14px;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+                padding: 4px;
+            }
+            table.inner td {
+                padding: 2px;
+            }
+        </style>
+    </head>
+    <body>
+    <h3>Color Key</h3>
+<ul>
+        <li>
+        <b>&#215;A:<span style="background-color:rgba(229, 195, 91, 0.5)">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b>
+        </li>
+        
+        <li>
+        <b>&#215;B:<span style="background-color:rgba(160, 229, 91, 0.5)">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b>
+        </li>
+        
+        <li>
+        <b>&#215;C²:<span style="background-color:rgba(91, 229, 126, 0.5)">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b>
+        </li>
+        
+        <li>
+        <b>&#215;C:<span style="background-color:rgba(91, 229, 229, 0.5)">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b>
+        </li>
+        
+        <li>
+        <b>&#215;D:<span style="background-color:rgba(91, 126, 229, 0.5)">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b>
+        </li>
+        
+        <li>
+        <b>&#215;D²:<span style="background-color:rgba(160, 91, 229, 0.5)">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b>
+        </li>
+        
+        <li>
+        <b>&#215;A²:<span style="background-color:rgba(229, 91, 195, 0.5)">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b>
+        </li>
+        
+        <li>
+        <b>&#215;B²:<span style="background-color:rgba(229, 91, 91, 0.5)">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b>
+        </li>
+        </ul><h3>Matrix 0</h3>
+<table class="outer">
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>C</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>D</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>C</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>D</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h3>Matrix 1</h3>
+<table class="outer">
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:rgb(178,133,0);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,66,0);"><b>A</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(178,133,0);"><b>C</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,66,0);"><b>AC</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,133,0);"><b>B</b></td>
+<td style="color:rgb(178,66,0);"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,133,0);"><b>BC</b></td>
+<td style="color:rgb(178,66,0);"><b>C</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(89,178,0);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,178,0);"><b>A</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(89,178,0);"><b>C</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,178,0);"><b>AC</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,178,0);"><b>B</b></td>
+<td style="color:rgb(156,178,0);"><b>1</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,178,0);"><b>BC</b></td>
+<td style="color:rgb(156,178,0);"><b>C</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:rgb(0,178,44);"><b>D</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,178,0);"><b>AD</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(0,178,44);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,178,0);"><b>A</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,44);"><b>BD</b></td>
+<td style="color:rgb(22,178,0);"><b>D</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,44);"><b>B</b></td>
+<td style="color:rgb(22,178,0);"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(0,178,178);"><b>D</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,178,111);"><b>AD</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(0,178,178);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,178,111);"><b>A</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,178);"><b>BD</b></td>
+<td style="color:rgb(0,178,111);"><b>D</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,178);"><b>B</b></td>
+<td style="color:rgb(0,178,111);"><b>1</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(0,44,178);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,111,178);"><b>A</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(0,44,178);"><b>C</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,111,178);"><b>AC</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,44,178);"><b>B</b></td>
+<td style="color:rgb(0,111,178);"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,44,178);"><b>BC</b></td>
+<td style="color:rgb(0,111,178);"><b>C</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(89,0,178);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,0,178);"><b>A</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(89,0,178);"><b>C</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,0,178);"><b>AC</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,0,178);"><b>B</b></td>
+<td style="color:rgb(22,0,178);"><b>1</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,0,178);"><b>BC</b></td>
+<td style="color:rgb(22,0,178);"><b>C</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(178,0,133);"><b>D</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,0,178);"><b>AD</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(178,0,133);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,0,178);"><b>A</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,0,133);"><b>BD</b></td>
+<td style="color:rgb(156,0,178);"><b>D</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,0,133);"><b>B</b></td>
+<td style="color:rgb(156,0,178);"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(178,0,0);"><b>D</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,0,66);"><b>AD</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(178,0,0);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,0,66);"><b>A</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,0,0);"><b>BD</b></td>
+<td style="color:rgb(178,0,66);"><b>D</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,0,0);"><b>B</b></td>
+<td style="color:rgb(178,0,66);"><b>1</b></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h3>Matrix 2</h3>
+<table class="outer">
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>A</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>AC</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(178,66,0);"><b>C²</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(178,66,0);"><b>AC²</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(178,66,0);"><b>C³</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(178,66,0);"><b>AC³</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>B</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>BC</b></td>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(178,133,0);"><b>BC²</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(178,133,0);"><b>C²</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(178,133,0);"><b>BC³</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(178,133,0);"><b>C³</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>A</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>AC</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(156,178,0);"><b>C²</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(156,178,0);"><b>AC²</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(156,178,0);"><b>C³</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(156,178,0);"><b>AC³</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>B</b></td>
+<td style="color:black;"><b>1</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>BC</b></td>
+<td style="color:black;"><b>C</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(89,178,0);"><b>BC²</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(89,178,0);"><b>C²</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(89,178,0);"><b>BC³</b></td>
+<td style="background-color:rgba(91, 229, 126, 0.5); color:rgb(89,178,0);"><b>C³</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:rgb(22,178,0);"><b>D</b></td>
+<td style="color:rgb(22,178,0);"><b>AD</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(22,178,0);"><b>1</b></td>
+<td style="color:rgb(22,178,0);"><b>A</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(178,66,0);"><b>C</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(178,66,0);"><b>AC</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(178,66,0);"><b>C²</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(178,66,0);"><b>AC²</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:rgb(0,178,44);"><b>BD</b></td>
+<td style="color:rgb(0,178,44);"><b>D</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(0,178,44);"><b>B</b></td>
+<td style="color:rgb(0,178,44);"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(178,133,0);"><b>BC</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(178,133,0);"><b>C</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(178,133,0);"><b>BC²</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(178,133,0);"><b>C²</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(0,178,111);"><b>D</b></td>
+<td style="color:rgb(0,178,111);"><b>AD</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(0,178,111);"><b>1</b></td>
+<td style="color:rgb(0,178,111);"><b>A</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(156,178,0);"><b>C</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(156,178,0);"><b>AC</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(156,178,0);"><b>C²</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(156,178,0);"><b>AC²</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(0,178,178);"><b>BD</b></td>
+<td style="color:rgb(0,178,178);"><b>D</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(0,178,178);"><b>B</b></td>
+<td style="color:rgb(0,178,178);"><b>1</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(89,178,0);"><b>BC</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(89,178,0);"><b>C</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(89,178,0);"><b>BC²</b></td>
+<td style="background-color:rgba(91, 229, 229, 0.5); color:rgb(89,178,0);"><b>C²</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(22,178,0);"><b>D²</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(22,178,0);"><b>AD²</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(22,178,0);"><b>D</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(22,178,0);"><b>AD</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(178,66,0);"><b>1</b></td>
+<td style="color:rgb(178,66,0);"><b>A</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(178,66,0);"><b>C</b></td>
+<td style="color:rgb(178,66,0);"><b>AC</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,44);"><b>BD²</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,44);"><b>D²</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,44);"><b>BD</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,44);"><b>D</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(178,133,0);"><b>B</b></td>
+<td style="color:rgb(178,133,0);"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:rgb(178,133,0);"><b>BC</b></td>
+<td style="color:rgb(178,133,0);"><b>C</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,111);"><b>D²</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,111);"><b>AD²</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,111);"><b>D</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,111);"><b>AD</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(156,178,0);"><b>1</b></td>
+<td style="color:rgb(156,178,0);"><b>A</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(156,178,0);"><b>C</b></td>
+<td style="color:rgb(156,178,0);"><b>AC</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,178);"><b>BD²</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,178);"><b>D²</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,178);"><b>BD</b></td>
+<td style="background-color:rgba(91, 126, 229, 0.5); color:rgb(0,178,178);"><b>D</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(89,178,0);"><b>B</b></td>
+<td style="color:rgb(89,178,0);"><b>1</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:rgb(89,178,0);"><b>BC</b></td>
+<td style="color:rgb(89,178,0);"><b>C</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(22,178,0);"><b>D³</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(22,178,0);"><b>AD³</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(22,178,0);"><b>D²</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(22,178,0);"><b>AD²</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>AD</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>A</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,44);"><b>BD³</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,44);"><b>D³</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,44);"><b>BD²</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,44);"><b>D²</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>BD</b></td>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>B</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,111);"><b>D³</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,111);"><b>AD³</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,111);"><b>D²</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,111);"><b>AD²</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>AD</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>A</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,178);"><b>BD³</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,178);"><b>D³</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,178);"><b>BD²</b></td>
+<td style="background-color:rgba(160, 91, 229, 0.5); color:rgb(0,178,178);"><b>D²</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>BD</b></td>
+<td style="color:black;"><b>D</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>&nbsp;</b></td>
+<td style="color:black;"><b>B</b></td>
+<td style="color:black;"><b>1</b></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h3>Matrix 3</h3>
+<table class="outer">
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>A</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(178,66,0);"><b>A²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(178,66,0);"><b>A³</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>AC</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(178,66,0);"><b>A²C</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(178,66,0);"><b>A³C</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>C²</b></td>
+<td style="color:black;"><b>AC²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(178,66,0);"><b>A²C²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(178,66,0);"><b>A³C²</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>C³</b></td>
+<td style="color:black;"><b>AC³</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(178,66,0);"><b>A²C³</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(178,66,0);"><b>A³C³</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:rgb(178,133,0);"><b>B</b></td>
+<td style="color:rgb(178,133,0);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,66,0);"><b>A</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,66,0);"><b>A²</b></td>
+</tr>
+<tr>
+<td style="color:rgb(178,133,0);"><b>BC</b></td>
+<td style="color:rgb(178,133,0);"><b>C</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,66,0);"><b>AC</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,66,0);"><b>A²C</b></td>
+</tr>
+<tr>
+<td style="color:rgb(178,133,0);"><b>BC²</b></td>
+<td style="color:rgb(178,133,0);"><b>C²</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,66,0);"><b>AC²</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,66,0);"><b>A²C²</b></td>
+</tr>
+<tr>
+<td style="color:rgb(178,133,0);"><b>BC³</b></td>
+<td style="color:rgb(178,133,0);"><b>C³</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,66,0);"><b>AC³</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(178,66,0);"><b>A²C³</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,133,0);"><b>B²</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,133,0);"><b>B</b></td>
+<td style="color:rgb(178,66,0);"><b>1</b></td>
+<td style="color:rgb(178,66,0);"><b>A</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,133,0);"><b>B²C</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,133,0);"><b>BC</b></td>
+<td style="color:rgb(178,66,0);"><b>C</b></td>
+<td style="color:rgb(178,66,0);"><b>AC</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,133,0);"><b>B²C²</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,133,0);"><b>BC²</b></td>
+<td style="color:rgb(178,66,0);"><b>C²</b></td>
+<td style="color:rgb(178,66,0);"><b>AC²</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,133,0);"><b>B²C³</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(178,133,0);"><b>BC³</b></td>
+<td style="color:rgb(178,66,0);"><b>C³</b></td>
+<td style="color:rgb(178,66,0);"><b>AC³</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(178,133,0);"><b>B³</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(178,133,0);"><b>B²</b></td>
+<td style="color:black;"><b>B</b></td>
+<td style="color:black;"><b>1</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(178,133,0);"><b>B³C</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(178,133,0);"><b>B²C</b></td>
+<td style="color:black;"><b>BC</b></td>
+<td style="color:black;"><b>C</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(178,133,0);"><b>B³C²</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(178,133,0);"><b>B²C²</b></td>
+<td style="color:black;"><b>BC²</b></td>
+<td style="color:black;"><b>C²</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(178,133,0);"><b>B³C³</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(178,133,0);"><b>B²C³</b></td>
+<td style="color:black;"><b>BC³</b></td>
+<td style="color:black;"><b>C³</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>AD</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(156,178,0);"><b>A²D</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(156,178,0);"><b>A³D</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>A</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(156,178,0);"><b>A²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(156,178,0);"><b>A³</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>AC</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(156,178,0);"><b>A²C</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(156,178,0);"><b>A³C</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>C²</b></td>
+<td style="color:black;"><b>AC²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(156,178,0);"><b>A²C²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(156,178,0);"><b>A³C²</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:rgb(89,178,0);"><b>BD</b></td>
+<td style="color:rgb(89,178,0);"><b>D</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,178,0);"><b>AD</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,178,0);"><b>A²D</b></td>
+</tr>
+<tr>
+<td style="color:rgb(89,178,0);"><b>B</b></td>
+<td style="color:rgb(89,178,0);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,178,0);"><b>A</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,178,0);"><b>A²</b></td>
+</tr>
+<tr>
+<td style="color:rgb(89,178,0);"><b>BC</b></td>
+<td style="color:rgb(89,178,0);"><b>C</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,178,0);"><b>AC</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,178,0);"><b>A²C</b></td>
+</tr>
+<tr>
+<td style="color:rgb(89,178,0);"><b>BC²</b></td>
+<td style="color:rgb(89,178,0);"><b>C²</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,178,0);"><b>AC²</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(156,178,0);"><b>A²C²</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,178,0);"><b>B²D</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,178,0);"><b>BD</b></td>
+<td style="color:rgb(156,178,0);"><b>D</b></td>
+<td style="color:rgb(156,178,0);"><b>AD</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,178,0);"><b>B²</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,178,0);"><b>B</b></td>
+<td style="color:rgb(156,178,0);"><b>1</b></td>
+<td style="color:rgb(156,178,0);"><b>A</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,178,0);"><b>B²C</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,178,0);"><b>BC</b></td>
+<td style="color:rgb(156,178,0);"><b>C</b></td>
+<td style="color:rgb(156,178,0);"><b>AC</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,178,0);"><b>B²C²</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(89,178,0);"><b>BC²</b></td>
+<td style="color:rgb(156,178,0);"><b>C²</b></td>
+<td style="color:rgb(156,178,0);"><b>AC²</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(89,178,0);"><b>B³D</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(89,178,0);"><b>B²D</b></td>
+<td style="color:black;"><b>BD</b></td>
+<td style="color:black;"><b>D</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(89,178,0);"><b>B³</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(89,178,0);"><b>B²</b></td>
+<td style="color:black;"><b>B</b></td>
+<td style="color:black;"><b>1</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(89,178,0);"><b>B³C</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(89,178,0);"><b>B²C</b></td>
+<td style="color:black;"><b>BC</b></td>
+<td style="color:black;"><b>C</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(89,178,0);"><b>B³C²</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(89,178,0);"><b>B²C²</b></td>
+<td style="color:black;"><b>BC²</b></td>
+<td style="color:black;"><b>C²</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>D²</b></td>
+<td style="color:black;"><b>AD²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(22,178,0);"><b>A²D²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(22,178,0);"><b>A³D²</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>AD</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(22,178,0);"><b>A²D</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(22,178,0);"><b>A³D</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>A</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(22,178,0);"><b>A²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(22,178,0);"><b>A³</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>C</b></td>
+<td style="color:black;"><b>AC</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(22,178,0);"><b>A²C</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(22,178,0);"><b>A³C</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:rgb(0,178,44);"><b>BD²</b></td>
+<td style="color:rgb(0,178,44);"><b>D²</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,178,0);"><b>AD²</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,178,0);"><b>A²D²</b></td>
+</tr>
+<tr>
+<td style="color:rgb(0,178,44);"><b>BD</b></td>
+<td style="color:rgb(0,178,44);"><b>D</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,178,0);"><b>AD</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,178,0);"><b>A²D</b></td>
+</tr>
+<tr>
+<td style="color:rgb(0,178,44);"><b>B</b></td>
+<td style="color:rgb(0,178,44);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,178,0);"><b>A</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,178,0);"><b>A²</b></td>
+</tr>
+<tr>
+<td style="color:rgb(0,178,44);"><b>BC</b></td>
+<td style="color:rgb(0,178,44);"><b>C</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,178,0);"><b>AC</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(22,178,0);"><b>A²C</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,44);"><b>B²D²</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,44);"><b>BD²</b></td>
+<td style="color:rgb(22,178,0);"><b>D²</b></td>
+<td style="color:rgb(22,178,0);"><b>AD²</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,44);"><b>B²D</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,44);"><b>BD</b></td>
+<td style="color:rgb(22,178,0);"><b>D</b></td>
+<td style="color:rgb(22,178,0);"><b>AD</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,44);"><b>B²</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,44);"><b>B</b></td>
+<td style="color:rgb(22,178,0);"><b>1</b></td>
+<td style="color:rgb(22,178,0);"><b>A</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,44);"><b>B²C</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,44);"><b>BC</b></td>
+<td style="color:rgb(22,178,0);"><b>C</b></td>
+<td style="color:rgb(22,178,0);"><b>AC</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,44);"><b>B³D²</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,44);"><b>B²D²</b></td>
+<td style="color:black;"><b>BD²</b></td>
+<td style="color:black;"><b>D²</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,44);"><b>B³D</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,44);"><b>B²D</b></td>
+<td style="color:black;"><b>BD</b></td>
+<td style="color:black;"><b>D</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,44);"><b>B³</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,44);"><b>B²</b></td>
+<td style="color:black;"><b>B</b></td>
+<td style="color:black;"><b>1</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,44);"><b>B³C</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,44);"><b>B²C</b></td>
+<td style="color:black;"><b>BC</b></td>
+<td style="color:black;"><b>C</b></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>
+<table class="inner">
+<tr>
+<td style="color:black;"><b>D³</b></td>
+<td style="color:black;"><b>AD³</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(0,178,111);"><b>A²D³</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(0,178,111);"><b>A³D³</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>D²</b></td>
+<td style="color:black;"><b>AD²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(0,178,111);"><b>A²D²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(0,178,111);"><b>A³D²</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>D</b></td>
+<td style="color:black;"><b>AD</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(0,178,111);"><b>A²D</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(0,178,111);"><b>A³D</b></td>
+</tr>
+<tr>
+<td style="color:black;"><b>1</b></td>
+<td style="color:black;"><b>A</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(0,178,111);"><b>A²</b></td>
+<td style="background-color:rgba(229, 91, 195, 0.5); color:rgb(0,178,111);"><b>A³</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="color:rgb(0,178,178);"><b>BD³</b></td>
+<td style="color:rgb(0,178,178);"><b>D³</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,178,111);"><b>AD³</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,178,111);"><b>A²D³</b></td>
+</tr>
+<tr>
+<td style="color:rgb(0,178,178);"><b>BD²</b></td>
+<td style="color:rgb(0,178,178);"><b>D²</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,178,111);"><b>AD²</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,178,111);"><b>A²D²</b></td>
+</tr>
+<tr>
+<td style="color:rgb(0,178,178);"><b>BD</b></td>
+<td style="color:rgb(0,178,178);"><b>D</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,178,111);"><b>AD</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,178,111);"><b>A²D</b></td>
+</tr>
+<tr>
+<td style="color:rgb(0,178,178);"><b>B</b></td>
+<td style="color:rgb(0,178,178);"><b>1</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,178,111);"><b>A</b></td>
+<td style="background-color:rgba(229, 195, 91, 0.5); color:rgb(0,178,111);"><b>A²</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,178);"><b>B²D³</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,178);"><b>BD³</b></td>
+<td style="color:rgb(0,178,111);"><b>D³</b></td>
+<td style="color:rgb(0,178,111);"><b>AD³</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,178);"><b>B²D²</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,178);"><b>BD²</b></td>
+<td style="color:rgb(0,178,111);"><b>D²</b></td>
+<td style="color:rgb(0,178,111);"><b>AD²</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,178);"><b>B²D</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,178);"><b>BD</b></td>
+<td style="color:rgb(0,178,111);"><b>D</b></td>
+<td style="color:rgb(0,178,111);"><b>AD</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,178);"><b>B²</b></td>
+<td style="background-color:rgba(160, 229, 91, 0.5); color:rgb(0,178,178);"><b>B</b></td>
+<td style="color:rgb(0,178,111);"><b>1</b></td>
+<td style="color:rgb(0,178,111);"><b>A</b></td>
+</tr>
+</table>
+</td>
+<td>
+<table class="inner">
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,178);"><b>B³D³</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,178);"><b>B²D³</b></td>
+<td style="color:black;"><b>BD³</b></td>
+<td style="color:black;"><b>D³</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,178);"><b>B³D²</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,178);"><b>B²D²</b></td>
+<td style="color:black;"><b>BD²</b></td>
+<td style="color:black;"><b>D²</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,178);"><b>B³D</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,178);"><b>B²D</b></td>
+<td style="color:black;"><b>BD</b></td>
+<td style="color:black;"><b>D</b></td>
+</tr>
+<tr>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,178);"><b>B³</b></td>
+<td style="background-color:rgba(229, 91, 91, 0.5); color:rgb(0,178,178);"><b>B²</b></td>
+<td style="color:black;"><b>B</b></td>
+<td style="color:black;"><b>1</b></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body></html>
